@@ -1,0 +1,6 @@
+{
+  "name": "Moringa Plus",
+  "description": "Bharti Wellness Moringa Plus supplement promotion and order page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
